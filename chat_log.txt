@@ -1,0 +1,54 @@
+User: sdfghjkl
+Bot: That's just a random sequence of letters from the keyboard.  Is there anything specific you'd like to do with it or know about it?
+
+
+User: hey bro
+Bot: Hey bro! What's up?
+
+
+User: hi
+Bot: Hi there! How can I help you today?
+
+
+User: what is ai
+Bot: AI, or Artificial Intelligence, is a broad field of computer science dedicated to creating systems capable of performing tasks that typically require human intelligence.  These tasks include things like:
+
+* **Learning:** Acquiring information and rules for using the information.
+* **Reasoning:** Using rules to reach approximate or definite conclusions.
+* **Problem-solving:** Finding solutions to complex situations.
+* **Perception:** Interpreting sensory information like images, sound, and text.
+* **Language understanding:** Processing and understanding human language.
+
+AI systems achieve these capabilities through various techniques, including:
+
+* **Machine learning (ML):**  Algorithms that allow systems to learn from data without explicit programming.  This includes subfields like deep learning (using artificial neural networks with many layers) and reinforcement learning (learning through trial and error).
+* **Natural language processing (NLP):** Enabling computers to understand, interpret, and generate human language.
+* **Computer vision:** Enabling computers to "see" and interpret images and videos.
+* **Robotics:** Combining AI with physical robots to perform tasks in the real world.
+* **Expert systems:**  Systems designed to mimic the decision-making ability of a human expert in a specific domain.
+
+It's important to distinguish between different types of AI:
+
+* **Narrow or Weak AI:** AI designed for a specific task, like playing chess or recommending products.  This is the most common type of AI today.
+* **General or Strong AI:** Hypothetical AI with human-level intelligence and the ability to perform any intellectual task a human can.  This type of AI does not yet exist.
+* **Super AI:** Hypothetical AI that surpasses human intelligence in all aspects.  This is purely speculative at this point.
+
+In short, AI is a rapidly evolving field with the potential to revolutionize many aspects of our lives, but it's crucial to understand its limitations and potential societal impacts.
+
+
+User: hey
+Bot: Hey there! How can I help you today?
+
+
+User: hey
+Bot: Hey there! How can I help you today?
+
+
+User: hi bro
+Bot: Hey bro! What's up?
+
+
+User: hey bro
+Bot: Hey bro! What's up?
+
+
